@@ -1,0 +1,14 @@
+
+.navbar {
+  color: whitesmoke;
+  padding: 2rem;
+  display: inline;
+}
+
+.navbar-li {
+    float: left;
+    margin-right: 1rem;
+}
+
+
+

@@ -1,0 +1,23 @@
+/* Component/page specific styles */
+
+.landing {
+  min-height: 100vh;
+  display: grid;
+  background-image: url('/public/images/landing-bg.png.jpeg');
+  background-size: cover;      /* or 'contain' if you prefer */ 
+  background-position: center; /* centers the image */ 
+  background-repeat: no-repeat;
+  /* optional overlay to improve contrast for content */
+  /*position: relative; */
+}
+
+
+
+
+
+
+
+
+
+
+

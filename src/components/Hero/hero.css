@@ -1,0 +1,9 @@
+.hero {
+  align-content: center;
+  padding: 10% 10% 10% 20%;
+
+  border: 2px solid black;
+  color: whitesmoke;
+  font-size: 1rem;
+
+}
